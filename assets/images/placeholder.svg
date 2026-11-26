@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0f1e"/>
+      <stop offset="100%" style="stop-color:#0d1426"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff"/>
+      <stop offset="100%" style="stop-color:#7b2fff"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <rect width="400" height="500" fill="none" stroke="url(#accent)" stroke-width="2" opacity="0.4"/>
+  <!-- Corner decorations -->
+  <polyline points="0,0 40,0 40,2 2,2 2,40 0,40" fill="none" stroke="#00d4ff" stroke-width="2"/>
+  <polyline points="400,0 360,0 360,2 398,2 398,40 400,40" fill="none" stroke="#00d4ff" stroke-width="2"/>
+  <polyline points="0,500 40,500 40,498 2,498 2,460 0,460" fill="none" stroke="#00d4ff" stroke-width="2"/>
+  <polyline points="400,500 360,500 360,498 398,498 398,460 400,460" fill="none" stroke="#00d4ff" stroke-width="2"/>
+  <!-- Silhouette -->
+  <ellipse cx="200" cy="160" rx="80" ry="80" fill="none" stroke="url(#accent)" stroke-width="1.5" opacity="0.5"/>
+  <ellipse cx="200" cy="160" rx="50" ry="50" fill="rgba(0,212,255,0.08)"/>
+  <circle cx="200" cy="150" r="38" fill="rgba(0,212,255,0.1)" stroke="#00d4ff" stroke-width="1" opacity="0.5"/>
+  <!-- Body -->
+  <path d="M120 340 Q120 260 200 260 Q280 260 280 340 L290 500 L110 500 Z" fill="rgba(0,212,255,0.06)" stroke="#00d4ff" stroke-width="1" opacity="0.4"/>
+  <!-- Scan lines -->
+  <line x1="0" y1="100" x2="400" y2="100" stroke="rgba(0,212,255,0.05)" stroke-width="1"/>
+  <line x1="0" y1="200" x2="400" y2="200" stroke="rgba(0,212,255,0.05)" stroke-width="1"/>
+  <line x1="0" y1="300" x2="400" y2="300" stroke="rgba(0,212,255,0.05)" stroke-width="1"/>
+  <line x1="0" y1="400" x2="400" y2="400" stroke="rgba(0,212,255,0.05)" stroke-width="1"/>
+  <!-- Text -->
+  <text x="200" y="440" text-anchor="middle" font-family="monospace" font-size="12" fill="rgba(0,212,255,0.6)" letter-spacing="4">YOUR PHOTO HERE</text>
+  <text x="200" y="460" text-anchor="middle" font-family="monospace" font-size="10" fill="rgba(0,212,255,0.3)" letter-spacing="2">profile.jpg</text>
+</svg>
